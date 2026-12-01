@@ -31,5 +31,6 @@ My solutions to [Advent of Code](https://adventofcode.com/). 🎄
 2. Run `yarn solve yyyy d`
 
 #### Years 2021+ (Python)
-1. Setup `python -m pip install -r requirements.txt`
-2. Run `yarn pysolve yyyy d`
+1. `python -m pip install -r requirements.txt`
+2. `yarn install`
+3. `yarn pysolve yyyy d`
