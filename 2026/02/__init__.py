@@ -1,5 +1,6 @@
-from pyutils import *
 import collections
+
+from pyutils import *
 
 pattern = "roygbv"
 
